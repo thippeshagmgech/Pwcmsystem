@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PWCM | Public Waste Collection Monitoring System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/home.css') }}">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+
+    <a href="/" class="logo">
+        <span>♻</span>
+        <div>
+           CleanCity
+            <small> Public Waste Collection<br>Monitoring System</small>
+        </div>
+    </a>
+
+    <div class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+
+        <a href="{{ url_for('login') }}" class="login-btn">♙ Login</a>
+        <a href="{{ url_for('register') }}" class="register-btn">♟ Register</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag">🌿 Smart Waste Management</span>
+
+        <h1>
+            Clean City,<br>
+            <span>Healthy Life.</span>
+        </h1>
+
+        <p>
+            Report waste issues, track collection and
+            keep our city clean.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="{{ url_for('login') }}" class="report-btn">
+                ⚑ Report Waste
+            </a>
+
+            <a href="#about" class="learn-btn">
+                Learn More →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- USER ROLES -->
+<section class="roles">
+
+    <div class="role-card">
+        <div class="role-icon">👥</div>
+        <div>
+            <h3>Citizen</h3>
+            <p>Report & Track</p>
+        </div>
+    </div>
+
+    <div class="role-card">
+        <div class="role-icon">⚙</div>
+        <div>
+            <h3>Admin</h3>
+            <p>Manage & Assign</p>
+        </div>
+    </div>
+
+    <div class="role-card">
+        <div class="role-icon">🚛</div>
+        <div>
+            <h3>Worker</h3>
+            <p>Collect & Update</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <h2>About CleanCity</h2>
+    <div class="underline"></div>
+
+    <p>
+        A web-based system to report, manage and monitor
+        waste collection for a cleaner and healthier city.
+    </p>
+
+</section>
+
+
+<!-- FEATURES -->
+<section class="features" id="features">
+
+    <h2>Key Features</h2>
+    <div class="underline"></div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <div class="feature-icon">☑</div>
+            <h3>Report Complaint</h3>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">☷</div>
+            <h3>Assign & Track</h3>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">▥</div>
+            <h3>View Reports</h3>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">♧</div>
+            <h3>Status Updates</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer id="contact">
+
+    <div class="footer-logo">
+        ♻ CleanCity
+    </div>
+
+    <div class="footer-title">
+        Municipal Sanitation Department
+    </div>
+
+    <p>© 2026 CleanCity. All Rights Reserved.</p>
+
+</footer>
+
+
+</body>
+</html>
